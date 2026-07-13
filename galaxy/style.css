@@ -1,0 +1,179 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+
+    width:100%;
+    height:100%;
+    overflow:hidden;
+
+    background:#000000;
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+}
+
+/* ===========================
+   CANVAS
+=========================== */
+
+canvas{
+
+    display:block;
+    background:#000;
+
+}
+
+/* ===========================
+   TEXTO
+=========================== */
+
+#overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    top:40px;
+
+    left:0;
+
+    text-align:center;
+
+    z-index:100;
+
+    pointer-events:none;
+
+}
+
+#overlay h1{
+
+    color:#ff0000;
+
+    font-size:58px;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    text-shadow:
+
+    0 0 8px #ee0101,
+
+    0 0 18px #e01f05,
+
+    0 0 35px #9c0303,
+
+    0 0 60px #ff0000;
+
+    animation:
+
+    glow 2s infinite alternate;
+
+}
+
+#overlay p{
+
+    margin-top:15px;
+
+    color:#dbdbdb;
+
+    font-size:18px;
+
+    letter-spacing:2px;
+
+}
+
+/* ===========================
+   LOADING
+=========================== */
+
+#loading{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:26px;
+
+    background:#000000;
+
+    z-index:500;
+
+    transition:1s;
+
+}
+
+/* ===========================
+   ANIMAÇÕES
+=========================== */
+
+@keyframes glow{
+
+    from{
+
+        text-shadow:
+
+        0 0 8px #fa0909,
+
+        0 0 18px #ec0e0e,
+
+        0 0 30px #eb0a0a;
+
+    }
+
+    to{
+
+        text-shadow:
+
+        0 0 15px #701515,
+
+        0 0 35px #b41313,
+
+        0 0 70px #d80b0b,
+
+        0 0 120px #cc1010;
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVO
+=========================== */
+
+@media(max-width:700px){
+
+#overlay h1{
+
+font-size:38px;
+
+}
+
+#overlay p{
+
+font-size:14px;
+
+}
+
+}
